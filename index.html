@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sabitha Sankar | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(135deg,#09090f,#181825,#111827);
+color:white;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+nav{
+width:100%;
+padding:18px 10%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:fixed;
+top:0;
+background:rgba(0,0,0,0.35);
+backdrop-filter:blur(14px);
+z-index:1000;
+}
+
+nav h1{
+font-size:30px;
+color:#c084fc;
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+transition:.3s;
+font-weight:500;
+}
+
+nav a:hover{
+color:#c084fc;
+}
+
+/* HERO */
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:120px 10%;
+gap:80px;
+flex-wrap:wrap;
+animation:fadeUp 1s ease;
+}
+
+.hero-text{
+flex:1;
+min-width:300px;
+}
+
+.hero-text h3{
+font-size:28px;
+color:#d8b4fe;
+}
+
+.hero-text h1{
+font-size:75px;
+line-height:1.1;
+margin-top:10px;
+}
+
+.hero-text span{
+color:#c084fc;
+}
+
+.hero-text p{
+margin-top:20px;
+line-height:1.9;
+color:#d1d5db;
+}
+
+.buttons{
+margin-top:30px;
+display:flex;
+gap:18px;
+flex-wrap:wrap;
+}
+
+.btn{
+padding:14px 30px;
+border-radius:12px;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+}
+
+.btn-primary{
+background:#7c3aed;
+color:white;
+}
+
+.btn-primary:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 25px rgba(124,58,237,.5);
+}
+
+.btn-outline{
+border:2px solid #7c3aed;
+color:#d8b4fe;
+}
+
+.btn-outline:hover{
+background:#7c3aed;
+color:white;
+}
+
+/* IMAGE */
+
+.hero-image img{
+width:320px;
+height:320px;
+border-radius:25px;
+object-fit:cover;
+border:5px solid #a855f7;
+box-shadow:0 0 40px rgba(168,85,247,.4);
+animation:float 3s ease-in-out infinite;
+}
+
+/* SECTIONS */
+
+section{
+padding:100px 10%;
+}
+
+.title{
+text-align:center;
+font-size:42px;
+margin-bottom:50px;
+color:#d8b4fe;
+}
+
+.glass{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,.1);
+border-radius:20px;
+padding:35px;
+backdrop-filter:blur(10px);
+transition:.3s;
+}
+
+.glass:hover{
+transform:translateY(-8px);
+}
+
+/* ABOUT */
+
+.about{
+text-align:center;
+line-height:2;
+color:#d1d5db;
+}
+
+/* SKILLS */
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.skill-card{
+text-align:center;
+animation:fadeSkill .8s ease;
+transition:.35s;
+cursor:pointer;
+}
+
+.skill-card:hover{
+transform:translateY(-10px) scale(1.05);
+box-shadow:0 0 25px rgba(168,85,247,.35);
+border:1px solid #a855f7;
+}
+
+.skill-card h3{
+font-size:20px;
+color:#fff;
+}
+
+.skill-card span{
+display:block;
+margin-top:8px;
+font-size:14px;
+color:#d8b4fe;
+}
+
+/* PROJECTS */
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.project-card h3{
+color:#d8b4fe;
+margin-bottom:12px;
+}
+
+.project-card p{
+line-height:1.8;
+color:#d1d5db;
+}
+
+.project-btn{
+display:inline-block;
+margin-top:20px;
+padding:10px 22px;
+background:#7c3aed;
+color:white;
+text-decoration:none;
+border-radius:10px;
+transition:.3s;
+}
+
+.project-btn:hover{
+background:#9333ea;
+}
+
+/* CONTACT */
+
+.contact{
+text-align:center;
+line-height:2;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:25px;
+border-top:1px solid rgba(255,255,255,.1);
+color:#94a3b8;
+}
+
+/* ANIMATIONS */
+
+@keyframes float{
+0%,100%{transform:translateY(0);}
+50%{transform:translateY(-12px);}
+}
+
+@keyframes fadeUp{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+@keyframes fadeSkill{
+from{
+opacity:0;
+transform:translateY(25px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+nav ul{
+display:none;
+}
+
+.hero{
+flex-direction:column-reverse;
+text-align:center;
+}
+
+.hero-text h1{
+font-size:52px;
+}
+
+.hero-image img{
+width:250px;
+height:250px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<h1>Sabitha.</h1>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h3>Hello, I'm</h3>
+
+<h1>Sabitha <span>Sankar</span></h1>
+
+<p>
+Passionate frontend developer and BCA student building
+modern responsive websites with clean UI and creative ideas.
+</p>
+
+<div class="buttons">
+
+<a href="#projects" class="btn btn-primary">View Projects</a>
+
+<a href="resume.jpg" target="_blank" class="btn btn-outline">
+View Resume
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+<img src="profile.jpg" alt="Sabitha">
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="glass about">
+
+<p>
+I am Sabitha Sankar, a motivated BCA student passionate about
+frontend development and modern web technologies. I enjoy
+building creative responsive websites and learning continuously.
+</p>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="title">Skills</h2>
+
+<div class="skills">
+
+<div class="glass skill-card">
+<h3>HTML <span>(Intermediate)</span></h3>
+</div>
+
+<div class="glass skill-card">
+<h3>CSS <span>(Intermediate)</span></h3>
+</div>
+
+<div class="glass skill-card">
+<h3>JavaScript <span>(Basic)</span></h3>
+</div>
+
+<div class="glass skill-card">
+<h3>Python <span>(Basic)</span></h3>
+</div>
+
+<div class="glass skill-card">
+<h3>SQL <span>(Basic)</span></h3>
+</div>
+
+<div class="glass skill-card">
+<h3>Java <span>(Basic)</span></h3>
+</div>
+
+<div class="glass skill-card">
+<h3>GitHub <span>(Basic)</span></h3>
+</div>
+
+<div class="glass skill-card">
+<h3>MS Excel <span>(Basic)</span></h3>
+</div>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2 class="title">Projects</h2>
+
+<div class="projects">
+
+<div class="glass project-card">
+<h3>Lost & Found Campus</h3>
+<p>Helps students report and recover lost items inside campus.</p>
+<a href="https://sabitha200603.github.io/lost-found-campus/" target="_blank" class="project-btn">View Project</a>
+</div>
+
+<div class="glass project-card">
+<h3>Smart Travel Planner</h3>
+<p>Plan trips and organize travel schedules easily.</p>
+<a href="https://sabitha200603.github.io/SmartTravelPlanner/" target="_blank" class="project-btn">View Project</a>
+</div>
+
+<div class="glass project-card">
+<h3>AI Study Planner</h3>
+<p>Smart planner to organize subjects and improve study focus.</p>
+<a href="https://sabitha200603.github.io/AI-Study-Planner/" target="_blank" class="project-btn">View Project</a>
+</div>
+
+<div class="glass project-card">
+<h3>Safe Spot Safety Alert</h3>
+<p>Emergency alert system to improve personal safety.</p>
+<a href="https://sabitha200603.github.io/SafeSpotSafetyAlert/" target="_blank" class="project-btn">View Project</a>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact</h2>
+
+<div class="glass contact">
+
+<p>Email : sabithasankar872006@gmail.com</p>
+<p>Phone : 7604948660</p>
+<p>Location : Tamil Nadu, India</p>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Sabitha Sankar | Portfolio
+
+</footer>
+
+</body>
+</html>
